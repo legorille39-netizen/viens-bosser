@@ -1,0 +1,23 @@
+# Dépendances et builds
+node_modules/
+dist/
+dist-ssr/
+.vite/
+
+# Secrets et variables locales
+.env
+.env.*
+!.env.example
+*.local
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Journaux et tests
+*.log
+npm-debug.log*
+coverage/
+test-results/

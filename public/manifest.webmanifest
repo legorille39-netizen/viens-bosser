@@ -1,0 +1,52 @@
+{
+  "name": "Viens bosser",
+  "short_name": "Viens bosser",
+  "description": "Tes cours PDF transformés en leçons, flashcards, QCM, mindmaps, podcasts et prédictions d'examen.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "/viens-bosser/",
+  "scope": "/viens-bosser/",
+  "id": "/viens-bosser/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#0b0614",
+  "theme_color": "#0b0614",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "/viens-bosser/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/viens-bosser/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/viens-bosser/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Importer un cours",
+      "short_name": "Importer",
+      "description": "Transformer un PDF ou une photo en révisions",
+      "url": "/viens-bosser/#/importer",
+      "icons": [{ "src": "/viens-bosser/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Réviser",
+      "short_name": "Réviser",
+      "description": "Reprendre la séance du jour",
+      "url": "/viens-bosser/#/reviser",
+      "icons": [{ "src": "/viens-bosser/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
